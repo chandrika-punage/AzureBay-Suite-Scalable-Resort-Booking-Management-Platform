@@ -86,9 +86,7 @@ A comprehensive full-stack **Hotel Room Booking and Management System** built wi
 - React 18
 - Redux Toolkit
 - Ant Design
-- Styled Components
 - Axios
-- Day.js
 - React Icons
 
 ### Admin Panel
@@ -142,6 +140,7 @@ Manage Rooms
 Manage Bookings
 Moderate Reviews
 Monitor Activity
+
 🔒 Security Features
 JWT Authentication
 Access & Refresh Tokens
